@@ -1,1 +1,1 @@
-<img src="x" onerror="alert(\'Remote script triggred!\')">
+<img src="x" onerror="alert('Remote script triggred!')">
