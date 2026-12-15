@@ -1,1 +1,1 @@
-alert("Hello Team from malicious payload");
+<img src="x" onerror="alert(\'Remote script triggred!\')">
